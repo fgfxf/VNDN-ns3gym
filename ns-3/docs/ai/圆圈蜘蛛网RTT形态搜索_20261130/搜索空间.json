@@ -1,0 +1,4423 @@
+{
+  "methods": [
+    {
+      "id": "S001",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "mean"
+    },
+    {
+      "id": "S002",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p50"
+    },
+    {
+      "id": "S003",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p75"
+    },
+    {
+      "id": "S004",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p90"
+    },
+    {
+      "id": "S005",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p95"
+    },
+    {
+      "id": "S006",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S007",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p99"
+    },
+    {
+      "id": "S008",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "max"
+    },
+    {
+      "id": "S009",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S010",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S011",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S012",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S013",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S014",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "mean"
+    },
+    {
+      "id": "S015",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p50"
+    },
+    {
+      "id": "S016",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p75"
+    },
+    {
+      "id": "S017",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p90"
+    },
+    {
+      "id": "S018",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p95"
+    },
+    {
+      "id": "S019",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S020",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p99"
+    },
+    {
+      "id": "S021",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "max"
+    },
+    {
+      "id": "S022",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S023",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S024",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S025",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S026",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S027",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "mean"
+    },
+    {
+      "id": "S028",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p50"
+    },
+    {
+      "id": "S029",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p75"
+    },
+    {
+      "id": "S030",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p90"
+    },
+    {
+      "id": "S031",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p95"
+    },
+    {
+      "id": "S032",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S033",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p99"
+    },
+    {
+      "id": "S034",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "max"
+    },
+    {
+      "id": "S035",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S036",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S037",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S038",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S039",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S040",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "mean"
+    },
+    {
+      "id": "S041",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p50"
+    },
+    {
+      "id": "S042",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p75"
+    },
+    {
+      "id": "S043",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p90"
+    },
+    {
+      "id": "S044",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p95"
+    },
+    {
+      "id": "S045",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S046",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p99"
+    },
+    {
+      "id": "S047",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "max"
+    },
+    {
+      "id": "S048",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S049",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S050",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S051",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S052",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S053",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "mean"
+    },
+    {
+      "id": "S054",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p50"
+    },
+    {
+      "id": "S055",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p75"
+    },
+    {
+      "id": "S056",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p90"
+    },
+    {
+      "id": "S057",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p95"
+    },
+    {
+      "id": "S058",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S059",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p99"
+    },
+    {
+      "id": "S060",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "max"
+    },
+    {
+      "id": "S061",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S062",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S063",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S064",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S065",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S066",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "mean"
+    },
+    {
+      "id": "S067",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p50"
+    },
+    {
+      "id": "S068",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p75"
+    },
+    {
+      "id": "S069",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p90"
+    },
+    {
+      "id": "S070",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p95"
+    },
+    {
+      "id": "S071",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S072",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p99"
+    },
+    {
+      "id": "S073",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "max"
+    },
+    {
+      "id": "S074",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S075",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S076",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S077",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S078",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S079",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "mean"
+    },
+    {
+      "id": "S080",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p50"
+    },
+    {
+      "id": "S081",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p75"
+    },
+    {
+      "id": "S082",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p90"
+    },
+    {
+      "id": "S083",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p95"
+    },
+    {
+      "id": "S084",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S085",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p99"
+    },
+    {
+      "id": "S086",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "max"
+    },
+    {
+      "id": "S087",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S088",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S089",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S090",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S091",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S092",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "mean"
+    },
+    {
+      "id": "S093",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p50"
+    },
+    {
+      "id": "S094",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p75"
+    },
+    {
+      "id": "S095",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p90"
+    },
+    {
+      "id": "S096",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p95"
+    },
+    {
+      "id": "S097",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S098",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p99"
+    },
+    {
+      "id": "S099",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "max"
+    },
+    {
+      "id": "S100",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S101",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S102",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S103",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S104",
+      "cohort": "success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S105",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "mean"
+    },
+    {
+      "id": "S106",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p50"
+    },
+    {
+      "id": "S107",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p75"
+    },
+    {
+      "id": "S108",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p90"
+    },
+    {
+      "id": "S109",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p95"
+    },
+    {
+      "id": "S110",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S111",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p99"
+    },
+    {
+      "id": "S112",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "max"
+    },
+    {
+      "id": "S113",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S114",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S115",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S116",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S117",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S118",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "mean"
+    },
+    {
+      "id": "S119",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p50"
+    },
+    {
+      "id": "S120",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p75"
+    },
+    {
+      "id": "S121",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p90"
+    },
+    {
+      "id": "S122",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p95"
+    },
+    {
+      "id": "S123",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S124",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p99"
+    },
+    {
+      "id": "S125",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "max"
+    },
+    {
+      "id": "S126",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S127",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S128",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S129",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S130",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S131",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "mean"
+    },
+    {
+      "id": "S132",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p50"
+    },
+    {
+      "id": "S133",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p75"
+    },
+    {
+      "id": "S134",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p90"
+    },
+    {
+      "id": "S135",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p95"
+    },
+    {
+      "id": "S136",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S137",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p99"
+    },
+    {
+      "id": "S138",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "max"
+    },
+    {
+      "id": "S139",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S140",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S141",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S142",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S143",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S144",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "mean"
+    },
+    {
+      "id": "S145",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p50"
+    },
+    {
+      "id": "S146",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p75"
+    },
+    {
+      "id": "S147",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p90"
+    },
+    {
+      "id": "S148",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p95"
+    },
+    {
+      "id": "S149",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S150",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p99"
+    },
+    {
+      "id": "S151",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "max"
+    },
+    {
+      "id": "S152",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S153",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S154",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S155",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S156",
+      "cohort": "success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S157",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "mean"
+    },
+    {
+      "id": "S158",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p50"
+    },
+    {
+      "id": "S159",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p75"
+    },
+    {
+      "id": "S160",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p90"
+    },
+    {
+      "id": "S161",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p95"
+    },
+    {
+      "id": "S162",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S163",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p99"
+    },
+    {
+      "id": "S164",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "max"
+    },
+    {
+      "id": "S165",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S166",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S167",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S168",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S169",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S170",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "mean"
+    },
+    {
+      "id": "S171",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p50"
+    },
+    {
+      "id": "S172",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p75"
+    },
+    {
+      "id": "S173",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p90"
+    },
+    {
+      "id": "S174",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p95"
+    },
+    {
+      "id": "S175",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S176",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p99"
+    },
+    {
+      "id": "S177",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "max"
+    },
+    {
+      "id": "S178",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S179",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S180",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S181",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S182",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S183",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "mean"
+    },
+    {
+      "id": "S184",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p50"
+    },
+    {
+      "id": "S185",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p75"
+    },
+    {
+      "id": "S186",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p90"
+    },
+    {
+      "id": "S187",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p95"
+    },
+    {
+      "id": "S188",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S189",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p99"
+    },
+    {
+      "id": "S190",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "max"
+    },
+    {
+      "id": "S191",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S192",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S193",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S194",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S195",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S196",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "mean"
+    },
+    {
+      "id": "S197",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p50"
+    },
+    {
+      "id": "S198",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p75"
+    },
+    {
+      "id": "S199",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p90"
+    },
+    {
+      "id": "S200",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p95"
+    },
+    {
+      "id": "S201",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S202",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p99"
+    },
+    {
+      "id": "S203",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "max"
+    },
+    {
+      "id": "S204",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S205",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S206",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S207",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S208",
+      "cohort": "success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S209",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "mean"
+    },
+    {
+      "id": "S210",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p50"
+    },
+    {
+      "id": "S211",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p75"
+    },
+    {
+      "id": "S212",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p90"
+    },
+    {
+      "id": "S213",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p95"
+    },
+    {
+      "id": "S214",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S215",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p99"
+    },
+    {
+      "id": "S216",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "max"
+    },
+    {
+      "id": "S217",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S218",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S219",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S220",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S221",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S222",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "mean"
+    },
+    {
+      "id": "S223",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p50"
+    },
+    {
+      "id": "S224",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p75"
+    },
+    {
+      "id": "S225",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p90"
+    },
+    {
+      "id": "S226",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p95"
+    },
+    {
+      "id": "S227",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S228",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p99"
+    },
+    {
+      "id": "S229",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "max"
+    },
+    {
+      "id": "S230",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S231",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S232",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S233",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S234",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S235",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "mean"
+    },
+    {
+      "id": "S236",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p50"
+    },
+    {
+      "id": "S237",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p75"
+    },
+    {
+      "id": "S238",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p90"
+    },
+    {
+      "id": "S239",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p95"
+    },
+    {
+      "id": "S240",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S241",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p99"
+    },
+    {
+      "id": "S242",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "max"
+    },
+    {
+      "id": "S243",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S244",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S245",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S246",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S247",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S248",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "mean"
+    },
+    {
+      "id": "S249",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p50"
+    },
+    {
+      "id": "S250",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p75"
+    },
+    {
+      "id": "S251",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p90"
+    },
+    {
+      "id": "S252",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p95"
+    },
+    {
+      "id": "S253",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S254",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p99"
+    },
+    {
+      "id": "S255",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "max"
+    },
+    {
+      "id": "S256",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S257",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S258",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S259",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S260",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S261",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "mean"
+    },
+    {
+      "id": "S262",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p50"
+    },
+    {
+      "id": "S263",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p75"
+    },
+    {
+      "id": "S264",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p90"
+    },
+    {
+      "id": "S265",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p95"
+    },
+    {
+      "id": "S266",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S267",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p99"
+    },
+    {
+      "id": "S268",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "max"
+    },
+    {
+      "id": "S269",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S270",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S271",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S272",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S273",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S274",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "mean"
+    },
+    {
+      "id": "S275",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p50"
+    },
+    {
+      "id": "S276",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p75"
+    },
+    {
+      "id": "S277",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p90"
+    },
+    {
+      "id": "S278",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p95"
+    },
+    {
+      "id": "S279",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S280",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p99"
+    },
+    {
+      "id": "S281",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "max"
+    },
+    {
+      "id": "S282",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S283",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S284",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S285",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S286",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S287",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "mean"
+    },
+    {
+      "id": "S288",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p50"
+    },
+    {
+      "id": "S289",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p75"
+    },
+    {
+      "id": "S290",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p90"
+    },
+    {
+      "id": "S291",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p95"
+    },
+    {
+      "id": "S292",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S293",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p99"
+    },
+    {
+      "id": "S294",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "max"
+    },
+    {
+      "id": "S295",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S296",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S297",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S298",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S299",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S300",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "mean"
+    },
+    {
+      "id": "S301",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p50"
+    },
+    {
+      "id": "S302",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p75"
+    },
+    {
+      "id": "S303",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p90"
+    },
+    {
+      "id": "S304",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p95"
+    },
+    {
+      "id": "S305",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S306",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p99"
+    },
+    {
+      "id": "S307",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "max"
+    },
+    {
+      "id": "S308",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S309",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S310",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S311",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S312",
+      "cohort": "common_success",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S313",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "mean"
+    },
+    {
+      "id": "S314",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p50"
+    },
+    {
+      "id": "S315",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p75"
+    },
+    {
+      "id": "S316",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p90"
+    },
+    {
+      "id": "S317",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p95"
+    },
+    {
+      "id": "S318",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S319",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p99"
+    },
+    {
+      "id": "S320",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "max"
+    },
+    {
+      "id": "S321",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S322",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S323",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S324",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S325",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S326",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "mean"
+    },
+    {
+      "id": "S327",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p50"
+    },
+    {
+      "id": "S328",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p75"
+    },
+    {
+      "id": "S329",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p90"
+    },
+    {
+      "id": "S330",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p95"
+    },
+    {
+      "id": "S331",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S332",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p99"
+    },
+    {
+      "id": "S333",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "max"
+    },
+    {
+      "id": "S334",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S335",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S336",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S337",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S338",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S339",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "mean"
+    },
+    {
+      "id": "S340",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p50"
+    },
+    {
+      "id": "S341",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p75"
+    },
+    {
+      "id": "S342",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p90"
+    },
+    {
+      "id": "S343",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p95"
+    },
+    {
+      "id": "S344",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S345",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p99"
+    },
+    {
+      "id": "S346",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "max"
+    },
+    {
+      "id": "S347",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S348",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S349",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S350",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S351",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S352",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "mean"
+    },
+    {
+      "id": "S353",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p50"
+    },
+    {
+      "id": "S354",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p75"
+    },
+    {
+      "id": "S355",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p90"
+    },
+    {
+      "id": "S356",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p95"
+    },
+    {
+      "id": "S357",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S358",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p99"
+    },
+    {
+      "id": "S359",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "max"
+    },
+    {
+      "id": "S360",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S361",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S362",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S363",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S364",
+      "cohort": "common_success",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S365",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "mean"
+    },
+    {
+      "id": "S366",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p50"
+    },
+    {
+      "id": "S367",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p75"
+    },
+    {
+      "id": "S368",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p90"
+    },
+    {
+      "id": "S369",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p95"
+    },
+    {
+      "id": "S370",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S371",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p99"
+    },
+    {
+      "id": "S372",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "max"
+    },
+    {
+      "id": "S373",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S374",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S375",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S376",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S377",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S378",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "mean"
+    },
+    {
+      "id": "S379",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p50"
+    },
+    {
+      "id": "S380",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p75"
+    },
+    {
+      "id": "S381",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p90"
+    },
+    {
+      "id": "S382",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p95"
+    },
+    {
+      "id": "S383",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S384",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p99"
+    },
+    {
+      "id": "S385",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "max"
+    },
+    {
+      "id": "S386",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S387",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S388",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S389",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S390",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S391",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "mean"
+    },
+    {
+      "id": "S392",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p50"
+    },
+    {
+      "id": "S393",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p75"
+    },
+    {
+      "id": "S394",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p90"
+    },
+    {
+      "id": "S395",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p95"
+    },
+    {
+      "id": "S396",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S397",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p99"
+    },
+    {
+      "id": "S398",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "max"
+    },
+    {
+      "id": "S399",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S400",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S401",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S402",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S403",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S404",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "mean"
+    },
+    {
+      "id": "S405",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p50"
+    },
+    {
+      "id": "S406",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p75"
+    },
+    {
+      "id": "S407",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p90"
+    },
+    {
+      "id": "S408",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p95"
+    },
+    {
+      "id": "S409",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S410",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p99"
+    },
+    {
+      "id": "S411",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "max"
+    },
+    {
+      "id": "S412",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S413",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S414",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S415",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S416",
+      "cohort": "common_success",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S417",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "mean"
+    },
+    {
+      "id": "S418",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p50"
+    },
+    {
+      "id": "S419",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p75"
+    },
+    {
+      "id": "S420",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p90"
+    },
+    {
+      "id": "S421",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p95"
+    },
+    {
+      "id": "S422",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S423",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "p99"
+    },
+    {
+      "id": "S424",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "max"
+    },
+    {
+      "id": "S425",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S426",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S427",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S428",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S429",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 1,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S430",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "mean"
+    },
+    {
+      "id": "S431",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p50"
+    },
+    {
+      "id": "S432",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p75"
+    },
+    {
+      "id": "S433",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p90"
+    },
+    {
+      "id": "S434",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p95"
+    },
+    {
+      "id": "S435",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S436",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "p99"
+    },
+    {
+      "id": "S437",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "max"
+    },
+    {
+      "id": "S438",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S439",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S440",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S441",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S442",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 2,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S443",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "mean"
+    },
+    {
+      "id": "S444",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p50"
+    },
+    {
+      "id": "S445",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p75"
+    },
+    {
+      "id": "S446",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p90"
+    },
+    {
+      "id": "S447",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p95"
+    },
+    {
+      "id": "S448",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S449",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "p99"
+    },
+    {
+      "id": "S450",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "max"
+    },
+    {
+      "id": "S451",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S452",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S453",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S454",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S455",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 3,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S456",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "mean"
+    },
+    {
+      "id": "S457",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p50"
+    },
+    {
+      "id": "S458",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p75"
+    },
+    {
+      "id": "S459",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p90"
+    },
+    {
+      "id": "S460",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p95"
+    },
+    {
+      "id": "S461",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S462",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "p99"
+    },
+    {
+      "id": "S463",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "max"
+    },
+    {
+      "id": "S464",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S465",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S466",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S467",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S468",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 4,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S469",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "mean"
+    },
+    {
+      "id": "S470",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p50"
+    },
+    {
+      "id": "S471",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p75"
+    },
+    {
+      "id": "S472",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p90"
+    },
+    {
+      "id": "S473",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p95"
+    },
+    {
+      "id": "S474",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S475",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "p99"
+    },
+    {
+      "id": "S476",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "max"
+    },
+    {
+      "id": "S477",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S478",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S479",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S480",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S481",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 5,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S482",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "mean"
+    },
+    {
+      "id": "S483",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p50"
+    },
+    {
+      "id": "S484",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p75"
+    },
+    {
+      "id": "S485",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p90"
+    },
+    {
+      "id": "S486",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p95"
+    },
+    {
+      "id": "S487",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S488",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "p99"
+    },
+    {
+      "id": "S489",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "max"
+    },
+    {
+      "id": "S490",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S491",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S492",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S493",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S494",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 6,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S495",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "mean"
+    },
+    {
+      "id": "S496",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p50"
+    },
+    {
+      "id": "S497",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p75"
+    },
+    {
+      "id": "S498",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p90"
+    },
+    {
+      "id": "S499",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p95"
+    },
+    {
+      "id": "S500",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S501",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "p99"
+    },
+    {
+      "id": "S502",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "max"
+    },
+    {
+      "id": "S503",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S504",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S505",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S506",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S507",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 8,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S508",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "mean"
+    },
+    {
+      "id": "S509",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p50"
+    },
+    {
+      "id": "S510",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p75"
+    },
+    {
+      "id": "S511",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p90"
+    },
+    {
+      "id": "S512",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p95"
+    },
+    {
+      "id": "S513",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S514",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "p99"
+    },
+    {
+      "id": "S515",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "max"
+    },
+    {
+      "id": "S516",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S517",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S518",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S519",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S520",
+      "cohort": "all",
+      "grouping": "time",
+      "width": 10,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S521",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "mean"
+    },
+    {
+      "id": "S522",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p50"
+    },
+    {
+      "id": "S523",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p75"
+    },
+    {
+      "id": "S524",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p90"
+    },
+    {
+      "id": "S525",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p95"
+    },
+    {
+      "id": "S526",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S527",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "p99"
+    },
+    {
+      "id": "S528",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "max"
+    },
+    {
+      "id": "S529",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S530",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S531",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S532",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S533",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 20,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S534",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "mean"
+    },
+    {
+      "id": "S535",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p50"
+    },
+    {
+      "id": "S536",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p75"
+    },
+    {
+      "id": "S537",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p90"
+    },
+    {
+      "id": "S538",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p95"
+    },
+    {
+      "id": "S539",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S540",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "p99"
+    },
+    {
+      "id": "S541",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "max"
+    },
+    {
+      "id": "S542",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S543",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S544",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S545",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S546",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 40,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S547",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "mean"
+    },
+    {
+      "id": "S548",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p50"
+    },
+    {
+      "id": "S549",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p75"
+    },
+    {
+      "id": "S550",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p90"
+    },
+    {
+      "id": "S551",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p95"
+    },
+    {
+      "id": "S552",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S553",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "p99"
+    },
+    {
+      "id": "S554",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "max"
+    },
+    {
+      "id": "S555",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S556",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S557",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S558",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S559",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 80,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S560",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "mean"
+    },
+    {
+      "id": "S561",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p50"
+    },
+    {
+      "id": "S562",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p75"
+    },
+    {
+      "id": "S563",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p90"
+    },
+    {
+      "id": "S564",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p95"
+    },
+    {
+      "id": "S565",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S566",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "p99"
+    },
+    {
+      "id": "S567",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "max"
+    },
+    {
+      "id": "S568",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S569",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S570",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S571",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S572",
+      "cohort": "all",
+      "grouping": "records",
+      "width": 160,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S573",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "mean"
+    },
+    {
+      "id": "S574",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p50"
+    },
+    {
+      "id": "S575",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p75"
+    },
+    {
+      "id": "S576",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p90"
+    },
+    {
+      "id": "S577",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p95"
+    },
+    {
+      "id": "S578",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S579",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "p99"
+    },
+    {
+      "id": "S580",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "max"
+    },
+    {
+      "id": "S581",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S582",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S583",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S584",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S585",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 20,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S586",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "mean"
+    },
+    {
+      "id": "S587",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p50"
+    },
+    {
+      "id": "S588",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p75"
+    },
+    {
+      "id": "S589",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p90"
+    },
+    {
+      "id": "S590",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p95"
+    },
+    {
+      "id": "S591",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S592",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "p99"
+    },
+    {
+      "id": "S593",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "max"
+    },
+    {
+      "id": "S594",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S595",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S596",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S597",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S598",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 40,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S599",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "mean"
+    },
+    {
+      "id": "S600",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p50"
+    },
+    {
+      "id": "S601",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p75"
+    },
+    {
+      "id": "S602",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p90"
+    },
+    {
+      "id": "S603",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p95"
+    },
+    {
+      "id": "S604",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S605",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "p99"
+    },
+    {
+      "id": "S606",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "max"
+    },
+    {
+      "id": "S607",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S608",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S609",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S610",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S611",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 80,
+      "statistic": "trim10"
+    },
+    {
+      "id": "S612",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "mean"
+    },
+    {
+      "id": "S613",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p50"
+    },
+    {
+      "id": "S614",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p75"
+    },
+    {
+      "id": "S615",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p90"
+    },
+    {
+      "id": "S616",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p95"
+    },
+    {
+      "id": "S617",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p97.5"
+    },
+    {
+      "id": "S618",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "p99"
+    },
+    {
+      "id": "S619",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "max"
+    },
+    {
+      "id": "S620",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "tail20"
+    },
+    {
+      "id": "S621",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "tail10"
+    },
+    {
+      "id": "S622",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "tail5"
+    },
+    {
+      "id": "S623",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "tail1"
+    },
+    {
+      "id": "S624",
+      "cohort": "all",
+      "grouping": "vehicle_records",
+      "width": 160,
+      "statistic": "trim10"
+    }
+  ],
+  "scenes": [
+    "circle",
+    "spidermap"
+  ],
+  "ranking": "min(RSD_VTDF,RSD_RTVTDF)/max(RSD_Naive,RSD_TKAN)",
+  "eligible": "all curves >=12 points and >=90s span; flat curves RSD>=0.1ms; both wavy curves RSD>=10ms",
+  "reference": {
+    "eligible": true,
+    "separation": 12.380869126732113,
+    "flat_sd_ms": 7.442358124347064,
+    "variable_sd_ms": 92.14286193181248,
+    "flat_axis_fraction": 0.007156316408312641,
+    "metrics": [
+      {
+        "points": 99,
+        "span_s": 111.47665459999999,
+        "minimum_ms": 298.55337915,
+        "maximum_ms": 319.69595805,
+        "residual_sd_ms": 3.0476869308275267,
+        "sd_ms": 3.0521914270050843,
+        "adjacent_mean_ms": 2.329876054336738
+      },
+      {
+        "points": 132,
+        "span_s": 114.8408882,
+        "minimum_ms": 299.018780825,
+        "maximum_ms": 1039.9705239,
+        "residual_sd_ms": 139.76250515243552,
+        "sd_ms": 139.76253576905654,
+        "adjacent_mean_ms": 109.18353332493061
+      },
+      {
+        "points": 139,
+        "span_s": 114.22665459999999,
+        "minimum_ms": 299.00714315,
+        "maximum_ms": 819.94538555,
+        "residual_sd_ms": 92.14286193181248,
+        "sd_ms": 92.61164587617772,
+        "adjacent_mean_ms": 72.31189540255637
+      },
+      {
+        "points": 137,
+        "span_s": 113.27086580869565,
+        "minimum_ms": 299.0271368,
+        "maximum_ms": 332.69935999999996,
+        "residual_sd_ms": 7.442358124347064,
+        "sd_ms": 7.456599701945409,
+        "adjacent_mean_ms": 8.117618905778453
+      }
+    ]
+  }
+}
