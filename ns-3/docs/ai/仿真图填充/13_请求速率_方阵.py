@@ -3,7 +3,8 @@
 """13_请求速率_方阵：单场景四指标图，只使用本文件内嵌数值。
 
 来源：paper-figures-followup-20261026/figures-paper-20261026/source-tables/aggregate.json。
-数值已与 paper-editable-20261028 的对应单图逐项核对。
+兴趣满足率的TKAN-PDF柱采用方阵兴趣满足率探索_20261203的更新数据；
+该子图虚线保留参考结果，其他三指标及其他策略仍为原数值。
 只需要 numpy / matplotlib，不读取其他脚本、原始数据或模型，不启动仿真或训练。
 """
 
@@ -96,7 +97,9 @@ def validate_data():
     for panel in DATA["panels"]:
         if [item["strategy"] for item in panel["series"]] != list(range(4)):
             raise ValueError("Each panel must retain all four strategies in order")
-        for item in panel["series"]:
+        all_series = panel["series"] + ([{"points": panel["original_tkan"]}]
+                                        if "original_tkan" in panel else [])
+        for item in all_series:
             if len(item["points"]) != count:
                 raise ValueError("Point count must match xlabels")
             for point in item["points"]:
@@ -139,6 +142,11 @@ def draw():
     fig, axes = plt.subplots(2, 2, figsize=FIGSIZE)
     for index, (ax, panel) in enumerate(zip(axes.flat, DATA["panels"])):
         draw_bars(ax, panel)
+        if panel["metric"] == "isr_percent":
+            positions = np.arange(len(DATA["xlabels"]), dtype=float) + 1.5 * GROUP_WIDTH / 4
+            ax.plot(positions, [p["estimate"] for p in panel["original_tkan"]],
+                    linestyle="--", marker="o", markersize=3, color="#50286B",
+                    linewidth=1, label="TKAN-PDF reference", zorder=4)
         ax.set_xlim(X_LIM if X_LIM is not None else (-.6, len(DATA["xlabels"]) - .4))
         limits = Y_LIMS[index]
         if limits is None:
@@ -189,7 +197,8 @@ def main():
 
 
 # ========= 完整绘图数值：可直接编辑 =========
-# estimate保留26图集的原中心值；run_sd是样本标准差，不是置信区间。
+# 仅ISR的TKAN-PDF采用2026-12-03的更新数据，其余保留26图集原值。
+# original_tkan保留参考均值/SD，虚线只绘均值；run_sd为样本标准差。
 # 成功RTT仍按成功请求数加权，不重算为每轮均值的简单平均。
 # None不可评价，0为真实零；每个points依次对应xlabels。
 # 请求速率图仅把横轴由请求总数K换成全网K/120，不改变任何纵轴值。
@@ -256,6 +265,11 @@ DATA = {'scene': 'grid',
             {'metric': 'isr_percent',
              'title': 'Interest satisfaction ratio',
              'ylabel': 'Interest satisfaction ratio (%)',
+             'original_tkan': [{'estimate': 92.1, 'run_sd': 0.04714045207911054},
+                               {'estimate': 91.71666666666667, 'run_sd': 0.07071067811865074},
+                               {'estimate': 89.88333333333333, 'run_sd': 1.6499158227686075},
+                               {'estimate': 87.03888888888889, 'run_sd': 4.65904801381803},
+                               {'estimate': 83.25416666666666, 'run_sd': 7.31266262877088}],
              'series': [{'strategy': 0,
                          'points': [{'estimate': 67.83333333333334, 'run_sd': 1.2727922061357835},
                                     {'estimate': 68.36666666666667, 'run_sd': 0.37712361663283406},
@@ -275,11 +289,11 @@ DATA = {'scene': 'grid',
                                     {'estimate': 89.73333333333333, 'run_sd': 2.7812866726670897},
                                     {'estimate': 86.59583333333333, 'run_sd': 4.8849293466970645}]},
                         {'strategy': 3,
-                         'points': [{'estimate': 92.1, 'run_sd': 0.04714045207911054},
-                                    {'estimate': 91.71666666666667, 'run_sd': 0.07071067811865074},
-                                    {'estimate': 89.88333333333333, 'run_sd': 1.6499158227686075},
-                                    {'estimate': 87.03888888888889, 'run_sd': 4.65904801381803},
-                                    {'estimate': 83.25416666666666, 'run_sd': 7.31266262877088}]}]},
+                         'points': [{'estimate': 91.1, 'run_sd': 0.6128258770283365},
+                                    {'estimate': 91.31666666666666, 'run_sd': 0.3535533905932738},
+                                    {'estimate': 90.99166666666667, 'run_sd': 0.8367430244040739},
+                                    {'estimate': 88.95555555555555, 'run_sd': 3.849803586460091},
+                                    {'estimate': 86.15, 'run_sd': 6.399316369738253}]}]},
             {'metric': 'network_mbit',
              'title': 'Network overhead',
              'ylabel': 'Network overhead (Mbit)',

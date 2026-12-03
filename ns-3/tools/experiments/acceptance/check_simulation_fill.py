@@ -140,8 +140,9 @@ class SimulationFillAcceptance(unittest.TestCase):
             values = [series['points'][index]['estimate'] / 1000 for series in inference['series']]
             self.assertIn('| ' + scene + ' | ' + ' | '.join(format(x, '.3f') for x in values) + ' |', section)
 
-    def test_nine_primary_figures_preserve_all_sealed_means_sd_and_rate_conversion(self):
+    def test_nine_primary_figures_preserve_sealed_data_with_explicit_grid_isr_adoption(self):
         checked_points = 0
+        adopted_points = 0
         for name, scene, scan in PRIMARY:
             with self.subTest(figure=name):
                 data = literal(PACKAGE / (name + '.py'), 'DATA')
@@ -158,11 +159,18 @@ class SimulationFillAcceptance(unittest.TestCase):
                     self.assertEqual([int(series['strategy']) for series in panel['series']], [0, 1, 2, 3])
                     for series in panel['series']:
                         self.assertEqual(len(series['points']), len(conditions))
-                        for condition, point in zip(conditions, series['points']):
+                        for index, (condition, point) in enumerate(zip(conditions, series['points'])):
                             source = self.points[scene, condition, int(series['strategy']), panel['metric']]
+                            if (scene == 'grid' and scan in ('vehicles', 'interest')
+                                    and panel['metric'] == 'isr_percent' and series['strategy'] == 3):
+                                # The new test verifies the adopted 80 ms values independently.
+                                # Keep checking every sealed 20 ms value in the reference line.
+                                point = panel['original_tkan'][index]
+                                adopted_points += 1
                             self.assertEqual(point, {key: source[key] for key in ('estimate', 'run_sd')})
                             checked_points += 1
         self.assertEqual(checked_points, 624)
+        self.assertEqual(adopted_points, 9)
 
     def test_primary_draw_has_four_panels_and_preserves_bar_heights_error_bars(self):
         for name, scene, scan in PRIMARY:
@@ -192,6 +200,48 @@ class SimulationFillAcceptance(unittest.TestCase):
                         self.assertEqual(len(axis.get_xticklabels()), len(namespace['DATA']['xlabels']))
                     for text in figure.findobj(match=Text):
                         self.assertIsNone(re.search(r'[\u3400-\u9fff]', text.get_text()), text.get_text())
+                finally:
+                    plt.close(figure)
+
+    def test_grid_isr_uses_hello80_results_and_retains_original_hello20_line(self):
+        source = ROOT / 'docs/ai/方阵兴趣满足率探索_20261203'
+        records = literal(source / '作图.py', 'DATA')
+        with (source / '逐轮结果.csv').open(encoding='utf-8', newline='') as stream:
+            rows = list(csv.DictReader(stream))
+        for name, record in zip(('10_消费者数量_方阵', '13_请求速率_方阵'), records):
+            with self.subTest(figure=name):
+                namespace = runpy.run_path(str(PACKAGE / (name + '.py')))
+                panel = namespace['DATA']['panels'][2]
+                # All four algorithms must match the selected exploration, including SD.
+                self.assertEqual(panel['series'], record['series'])
+                self.assertEqual(panel['original_tkan'], record['original_tkan'])
+                for condition, point in zip(record['conditions'], panel['series'][3]['points']):
+                    samples = [row for row in rows if row['condition'] == condition
+                               and int(row['period_ms']) == 80]
+                    self.assertEqual(sorted(int(row['seed']) for row in samples), [23009, 23010])
+                    values = [100 * int(row['satisfied']) / int(row['generated']) for row in samples]
+                    self.assertAlmostEqual(point['estimate'], statistics.mean(values), places=10)
+                    self.assertAlmostEqual(point['run_sd'], statistics.stdev(values), places=10)
+                figure = namespace['draw']()
+                try:
+                    self.assertEqual(len(figure.axes), 4)
+                    axis = figure.axes[2]
+                    lines = [line for line in axis.lines
+                             if line.get_label() == 'TKAN-PDF original (20 ms)']
+                    self.assertEqual(len(lines), 1)
+                    line = lines[0]
+                    self.assertEqual(line.get_linestyle(), '--')
+                    self.assertEqual(line.get_marker(), 'o')
+                    self.assertEqual(list(line.get_xdata()),
+                                     [i + 1.5 * namespace['GROUP_WIDTH'] / 4
+                                      for i in range(len(record['xlabels']))])
+                    self.assertEqual(list(line.get_ydata()),
+                                     [p['estimate'] for p in record['original_tkan']])
+                    self.assertIsNone(axis.get_legend())
+                    for text in figure.findobj(match=Text):
+                        self.assertIsNone(re.search(r'(20|80)\s*ms', text.get_text()))
+                    for other in (figure.axes[0], figure.axes[1], figure.axes[3]):
+                        self.assertFalse(any(l.get_linestyle() == '--' for l in other.lines))
                 finally:
                     plt.close(figure)
 

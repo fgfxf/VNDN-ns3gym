@@ -1,0 +1,396 @@
+{
+  "status": "pass",
+  "runs": [
+    {
+      "condition": "baseline",
+      "seed": 23009,
+      "period_ms": 160,
+      "generated": 6000,
+      "satisfied": 5504,
+      "isr_percent": 91.73333333333333,
+      "old_tkan_isr_percent": 91.05,
+      "old_rtvtdf_isr_percent": 92.3,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/baseline-s23009-hello160/20261203T041942.191717Z-a10b630b",
+      "manifest_sha256": "3bdb1264841385eab86a8fb83abd6ed787c3aff2dc92562464db25d6f68bbdc5",
+      "elapsed_seconds": 89.03671119292267
+    },
+    {
+      "condition": "baseline",
+      "seed": 23009,
+      "period_ms": 80,
+      "generated": 6000,
+      "satisfied": 5495,
+      "isr_percent": 91.58333333333333,
+      "old_tkan_isr_percent": 91.05,
+      "old_rtvtdf_isr_percent": 92.3,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/baseline-s23009-hello80/20261203T035707.048074Z-5a90d6be",
+      "manifest_sha256": "9bb8a1508abf71a2509321c221f75272c04c1a628f4f3d8b103a2536aebdfa90",
+      "elapsed_seconds": 103.55569867603481
+    },
+    {
+      "condition": "baseline",
+      "seed": 23010,
+      "period_ms": 160,
+      "generated": 6000,
+      "satisfied": 5390,
+      "isr_percent": 89.83333333333333,
+      "old_tkan_isr_percent": 88.71666666666667,
+      "old_rtvtdf_isr_percent": 91.25,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/baseline-s23010-hello160/20261203T042112.607960Z-750804a9",
+      "manifest_sha256": "2013a7d4819dc45e068837f2189eff3d486f153120b57315d10ffb627d5dfd6e",
+      "elapsed_seconds": 89.37935944297351
+    },
+    {
+      "condition": "baseline",
+      "seed": 23010,
+      "period_ms": 80,
+      "generated": 6000,
+      "satisfied": 5424,
+      "isr_percent": 90.4,
+      "old_tkan_isr_percent": 88.71666666666667,
+      "old_rtvtdf_isr_percent": 91.25,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/baseline-s23010-hello80/20261203T035852.064369Z-ebcd5963",
+      "manifest_sha256": "4aba1529284dc8f9ba90af5b92fd885c1ccf41566cabaafcafb6fb17a297be58",
+      "elapsed_seconds": 103.3171906771604
+    },
+    {
+      "condition": "n10-v30-k12000",
+      "seed": 23009,
+      "period_ms": 160,
+      "generated": 12000,
+      "satisfied": 10887,
+      "isr_percent": 90.725,
+      "old_tkan_isr_percent": 88.425,
+      "old_rtvtdf_isr_percent": 90.05,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n10-v30-k12000-s23009-hello160/20261203T034955.069240Z-85385722",
+      "manifest_sha256": "a7b4adcee0a1f2cf88be22c1acf0453ac2ad61df3898fd0a12c1cdadd211b7cb",
+      "elapsed_seconds": 124.0513954940252
+    },
+    {
+      "condition": "n10-v30-k12000",
+      "seed": 23009,
+      "period_ms": 80,
+      "generated": 12000,
+      "satisfied": 10881,
+      "isr_percent": 90.675,
+      "old_tkan_isr_percent": 88.425,
+      "old_rtvtdf_isr_percent": 90.05,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n10-v30-k12000-s23009-hello80/20261203T034752.386246Z-c8d5bcc1",
+      "manifest_sha256": "bf856df627e570287e0ede33988d99c90dfda595d95680748436e9bd8b73c29d",
+      "elapsed_seconds": 120.97554530482739
+    },
+    {
+      "condition": "n10-v30-k12000",
+      "seed": 23010,
+      "period_ms": 160,
+      "generated": 12000,
+      "satisfied": 9908,
+      "isr_percent": 82.56666666666666,
+      "old_tkan_isr_percent": 78.08333333333333,
+      "old_rtvtdf_isr_percent": 83.14166666666667,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n10-v30-k12000-s23010-hello160/20261203T041750.361207Z-3ede6c9e",
+      "manifest_sha256": "17df9fc4888ccf4a10e4332f628ffc5de84748b36471580cff20e10a351ab63f",
+      "elapsed_seconds": 110.23962274310179
+    },
+    {
+      "condition": "n10-v30-k12000",
+      "seed": 23010,
+      "period_ms": 80,
+      "generated": 12000,
+      "satisfied": 9795,
+      "isr_percent": 81.625,
+      "old_tkan_isr_percent": 78.08333333333333,
+      "old_rtvtdf_isr_percent": 83.14166666666667,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n10-v30-k12000-s23010-hello80/20261203T035510.459529Z-484f1675",
+      "manifest_sha256": "ce28d393dae8e28c44e5a9ced6eff47ed4d3594294c99d611f2615cd6ebc34e8",
+      "elapsed_seconds": 114.91629220196046
+    },
+    {
+      "condition": "n10-v30-k1500",
+      "seed": 23009,
+      "period_ms": 80,
+      "generated": 1500,
+      "satisfied": 1360,
+      "isr_percent": 90.66666666666667,
+      "old_tkan_isr_percent": 92.06666666666666,
+      "old_rtvtdf_isr_percent": 91.53333333333333,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n10-v30-k1500-s23009-hello80/20261203T040036.890193Z-e0b22e4c",
+      "manifest_sha256": "a40378525c1684531ef54d453476c4b21e25089903277911dbc8f441941f58d1",
+      "elapsed_seconds": 82.82817412214354
+    },
+    {
+      "condition": "n10-v30-k1500",
+      "seed": 23010,
+      "period_ms": 80,
+      "generated": 1500,
+      "satisfied": 1373,
+      "isr_percent": 91.53333333333333,
+      "old_tkan_isr_percent": 92.13333333333334,
+      "old_rtvtdf_isr_percent": 91.66666666666667,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n10-v30-k1500-s23010-hello80/20261203T040201.060044Z-ad6fac32",
+      "manifest_sha256": "310404684939b177ad47755e6c51ac59e747ae097b151d0bf21113b3aefb984b",
+      "elapsed_seconds": 79.2489678261336
+    },
+    {
+      "condition": "n10-v30-k3000",
+      "seed": 23009,
+      "period_ms": 80,
+      "generated": 3000,
+      "satisfied": 2747,
+      "isr_percent": 91.56666666666666,
+      "old_tkan_isr_percent": 91.76666666666667,
+      "old_rtvtdf_isr_percent": 91.7,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n10-v30-k3000-s23009-hello80/20261203T040321.604068Z-622f0582",
+      "manifest_sha256": "d6cf371a4c448c8bca3638a892109ef7f59b15fe1ad5b75aa03098a544d514dc",
+      "elapsed_seconds": 80.1181000249926
+    },
+    {
+      "condition": "n10-v30-k3000",
+      "seed": 23010,
+      "period_ms": 80,
+      "generated": 3000,
+      "satisfied": 2732,
+      "isr_percent": 91.06666666666666,
+      "old_tkan_isr_percent": 91.66666666666667,
+      "old_rtvtdf_isr_percent": 91.5,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n10-v30-k3000-s23010-hello80/20261203T040443.038879Z-244da910",
+      "manifest_sha256": "50b97de02dc3be1af98595707988882e00d4f6b54a30cb2f0868732e4905f11f",
+      "elapsed_seconds": 80.59540404309519
+    },
+    {
+      "condition": "n10-v30-k9000",
+      "seed": 23009,
+      "period_ms": 80,
+      "generated": 9000,
+      "satisfied": 8251,
+      "isr_percent": 91.67777777777778,
+      "old_tkan_isr_percent": 90.33333333333333,
+      "old_rtvtdf_isr_percent": 91.7,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n10-v30-k9000-s23009-hello80/20261203T040604.948135Z-37a1987c",
+      "manifest_sha256": "f97b07a6242fad66aed49e8cd314e896a7b4b241edd61b5323c6dd596e9cbdd7",
+      "elapsed_seconds": 110.72903135418892
+    },
+    {
+      "condition": "n10-v30-k9000",
+      "seed": 23010,
+      "period_ms": 80,
+      "generated": 9000,
+      "satisfied": 7761,
+      "isr_percent": 86.23333333333333,
+      "old_tkan_isr_percent": 83.74444444444444,
+      "old_rtvtdf_isr_percent": 87.76666666666667,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n10-v30-k9000-s23010-hello80/20261203T040757.315693Z-3b590593",
+      "manifest_sha256": "2e1e4c434742ea6b2189a23163ea176c962b151f65a01487998f773557a904bc",
+      "elapsed_seconds": 116.22330697998405
+    },
+    {
+      "condition": "n15-v30-k9000",
+      "seed": 23009,
+      "period_ms": 80,
+      "generated": 9000,
+      "satisfied": 8175,
+      "isr_percent": 90.83333333333333,
+      "old_tkan_isr_percent": 88.81111111111112,
+      "old_rtvtdf_isr_percent": 90.7,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n15-v30-k9000-s23009-hello80/20261203T040955.114670Z-2671ec9d",
+      "manifest_sha256": "9ae6a89c5a027c148458f4b6620217cadb12abbd80113fe6c5629ae9a0344a78",
+      "elapsed_seconds": 140.47625959780999
+    },
+    {
+      "condition": "n15-v30-k9000",
+      "seed": 23010,
+      "period_ms": 80,
+      "generated": 9000,
+      "satisfied": 8075,
+      "isr_percent": 89.72222222222223,
+      "old_tkan_isr_percent": 87.15555555555555,
+      "old_rtvtdf_isr_percent": 88.45555555555555,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n15-v30-k9000-s23010-hello80/20261203T041217.151405Z-2196dfd2",
+      "manifest_sha256": "82e9a4fcdaccfed35fe2bc5b56b01b614b65cd160885aaa09a0ffab9d3cf3087",
+      "elapsed_seconds": 130.31632652296685
+    },
+    {
+      "condition": "n20-v30-k12000",
+      "seed": 23009,
+      "period_ms": 160,
+      "generated": 12000,
+      "satisfied": 10836,
+      "isr_percent": 90.3,
+      "old_tkan_isr_percent": 86.41666666666667,
+      "old_rtvtdf_isr_percent": 88.21666666666667,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n20-v30-k12000-s23009-hello160/20261203T034501.166451Z-d760208b",
+      "manifest_sha256": "a0ecfc1458914e415493d51750e89fc89d6c792c261548366b95632028d16541",
+      "elapsed_seconds": 169.5002444589045
+    },
+    {
+      "condition": "n20-v30-k12000",
+      "seed": 23009,
+      "period_ms": 20,
+      "generated": 12000,
+      "satisfied": 10370,
+      "isr_percent": 86.41666666666667,
+      "old_tkan_isr_percent": 86.41666666666667,
+      "old_rtvtdf_isr_percent": 88.21666666666667,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n20-v30-k12000-s23009-hello20/20261203T033339.685976Z-6dcca6ff",
+      "manifest_sha256": "c2144ec2987aa1da08f149d033b0247dd837f533c5c8e6bcbcc0abda4362e6b6",
+      "elapsed_seconds": 220.42952152108774
+    },
+    {
+      "condition": "n20-v30-k12000",
+      "seed": 23009,
+      "period_ms": 80,
+      "generated": 12000,
+      "satisfied": 10739,
+      "isr_percent": 89.49166666666666,
+      "old_tkan_isr_percent": 86.41666666666667,
+      "old_rtvtdf_isr_percent": 88.21666666666667,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n20-v30-k12000-s23009-hello80/20261203T034026.814211Z-7bd2db0e",
+      "manifest_sha256": "822fd44bea31fa7de8d7bc542d29dc8fec86c1c6915631624deecc32dcfea983",
+      "elapsed_seconds": 189.3411587870214
+    },
+    {
+      "condition": "n20-v30-k12000",
+      "seed": 23010,
+      "period_ms": 80,
+      "generated": 12000,
+      "satisfied": 10636,
+      "isr_percent": 88.63333333333334,
+      "old_tkan_isr_percent": 85.33333333333333,
+      "old_rtvtdf_isr_percent": 87.44166666666666,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n20-v30-k12000-s23010-hello80/20261203T035210.795241Z-fffca0bf",
+      "manifest_sha256": "395e9959f283226d93e988f74d9c44a6aec4f11aa7885d8738b137390121656f",
+      "elapsed_seconds": 177.9070072302129
+    },
+    {
+      "condition": "n5-v30-k3000",
+      "seed": 23009,
+      "period_ms": 80,
+      "generated": 3000,
+      "satisfied": 2782,
+      "isr_percent": 92.73333333333333,
+      "old_tkan_isr_percent": 91.7,
+      "old_rtvtdf_isr_percent": 92.6,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n5-v30-k3000-s23009-hello80/20261203T041429.043975Z-a14b9309",
+      "manifest_sha256": "cb65e29e8729f122cf9168352665c943b795b861ecf7bd1dc9830d8b08018369",
+      "elapsed_seconds": 55.53574694087729
+    },
+    {
+      "condition": "n5-v30-k3000",
+      "seed": 23010,
+      "period_ms": 80,
+      "generated": 3000,
+      "satisfied": 2787,
+      "isr_percent": 92.9,
+      "old_tkan_isr_percent": 92.43333333333334,
+      "old_rtvtdf_isr_percent": 91.7,
+      "run": "data/experiments/grid-isr-improvement-20261203/runs/n5-v30-k3000-s23010-hello80/20261203T041525.844302Z-b5ab2be8",
+      "manifest_sha256": "80bfaad10feb72b87e9fc1068ba0d605f20b4d10a37f633d5002c10c56a5d13e",
+      "elapsed_seconds": 55.27926976699382
+    }
+  ],
+  "total_new_runs": 22,
+  "runtime_seconds": 2544.0003349094186,
+  "curve80": [
+    {
+      "condition": "n5-v30-k3000",
+      "estimate": 92.81666666666666,
+      "run_sd": 0.11785113019776126,
+      "run_values": [
+        92.73333333333333,
+        92.9
+      ],
+      "old_tkan_isr_percent": 92.06666666666666,
+      "old_rtvtdf_isr_percent": 92.15
+    },
+    {
+      "condition": "baseline",
+      "estimate": 90.99166666666667,
+      "run_sd": 0.8367430244040739,
+      "run_values": [
+        91.58333333333333,
+        90.4
+      ],
+      "old_tkan_isr_percent": 89.88333333333333,
+      "old_rtvtdf_isr_percent": 91.775
+    },
+    {
+      "condition": "n15-v30-k9000",
+      "estimate": 90.27777777777777,
+      "run_sd": 0.7856742013183783,
+      "run_values": [
+        90.83333333333333,
+        89.72222222222223
+      ],
+      "old_tkan_isr_percent": 87.98333333333333,
+      "old_rtvtdf_isr_percent": 89.57777777777778
+    },
+    {
+      "condition": "n20-v30-k12000",
+      "estimate": 89.0625,
+      "run_sd": 0.606933320518444,
+      "run_values": [
+        89.49166666666666,
+        88.63333333333334
+      ],
+      "old_tkan_isr_percent": 85.875,
+      "old_rtvtdf_isr_percent": 87.82916666666667
+    },
+    {
+      "condition": "n10-v30-k1500",
+      "estimate": 91.1,
+      "run_sd": 0.6128258770283365,
+      "run_values": [
+        90.66666666666667,
+        91.53333333333333
+      ],
+      "old_tkan_isr_percent": 92.1,
+      "old_rtvtdf_isr_percent": 91.6
+    },
+    {
+      "condition": "n10-v30-k3000",
+      "estimate": 91.31666666666666,
+      "run_sd": 0.3535533905932738,
+      "run_values": [
+        91.56666666666666,
+        91.06666666666666
+      ],
+      "old_tkan_isr_percent": 91.71666666666667,
+      "old_rtvtdf_isr_percent": 91.6
+    },
+    {
+      "condition": "n10-v30-k9000",
+      "estimate": 88.95555555555555,
+      "run_sd": 3.849803586460091,
+      "run_values": [
+        91.67777777777778,
+        86.23333333333333
+      ],
+      "old_tkan_isr_percent": 87.03888888888889,
+      "old_rtvtdf_isr_percent": 89.73333333333333
+    },
+    {
+      "condition": "n10-v30-k12000",
+      "estimate": 86.15,
+      "run_sd": 6.399316369738253,
+      "run_values": [
+        90.675,
+        81.625
+      ],
+      "old_tkan_isr_percent": 83.25416666666666,
+      "old_rtvtdf_isr_percent": 86.59583333333333
+    }
+  ],
+  "changed_preexisting_docs": [
+    "docs/ai/\u53d8\u66f4\u8bb0\u5f55.md"
+  ],
+  "checks": [
+    "All sealed artifact/input hashes match",
+    "All process exit codes zero",
+    "All generated requests have exactly one terminal; no late DATA counted",
+    "Independent generated/success/RTT sum match metrics",
+    "Each run has the same request schedule and physical trace as its old pair",
+    "Fixed model and actual period/timeout match plan",
+    "All 16 uniform80 condition/seed combinations present",
+    "All preexisting docs and official plots preserved except appended log"
+  ]
+}

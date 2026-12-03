@@ -30,7 +30,7 @@ PROVENANCE = {'source_table': 'data/experiments/paper-figures-followup-20261026/
  'source_sha256': 'abcee7d2c9fa41a3eabf202626359f4839109105c85c2d88be3f540d1bf252eb',
  'campaign': 'paper-figures-followup-20261026',
  'definition': 'Network-wide real map key counts: m_vehicleToCs and m_csToVehicles; not memory '
-               'bytes. 20 ms beacons, 5 Hz per vehicle, measurement [20,140) s; three seeds per '
+               'bytes. 5 Hz per vehicle, measurement [20,140) s; three seeds per '
                'vehicle count. Per-run time-weighted means and simultaneous network peaks, then '
                'mean/sample SD across runs.',
  'error_bars': 'One sample standard deviation; complete runs/processes are the repeat unit.'}

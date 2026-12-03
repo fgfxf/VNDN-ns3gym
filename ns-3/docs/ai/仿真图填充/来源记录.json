@@ -899,6 +899,68 @@
         "docs/ai/仿真图填充/周期候选覆盖率来源.json": "353f03e425f7e6f7fd6a0e6342af371311c900689ca33386695f9b3f6e53d49c",
         "docs/ai/仿真图填充/周期候选覆盖率逐轮数据.csv": "8f8830bcc680a2c187f2644268c02e1278d7a3c80fc7d90b935a8988583c62a4"
       }
+    },
+    {
+      "date": "2026-12-03",
+      "reason": "按用户要求采用方阵ISR探索结果，仅更新图10/13的TKAN-PDF满足率柱，保留参考虚线供预览。",
+      "figures": [
+        "10_消费者数量_方阵",
+        "13_请求速率_方阵"
+      ],
+      "changed_metric": "isr_percent",
+      "changed_strategy": 3,
+      "tkan_hello_interval_ms": 80,
+      "other_algorithms_hello_interval_ms": 20,
+      "reference_line": "Reference TKAN-PDF ISR means; not a separate decline-rate metric.",
+      "seeds": [
+        23009,
+        23010
+      ],
+      "source_campaign": "grid-isr-improvement-20261203",
+      "sources": {
+        "docs/ai/方阵兴趣满足率探索_20261203/作图.py": "14db89d522aa2d6851ef041441e3630a45dc263bbe970263da33c29bacd65a2e",
+        "docs/ai/方阵兴趣满足率探索_20261203/逐轮结果.csv": "402261d4211f2e26361f0b6589eed252e8ced2afdb394259459111f5ae290ff5",
+        "docs/ai/方阵兴趣满足率探索_20261203/验证结果.json": "c1887ebff3f1261cc545280b112cf744109e45a31d195b1445d4d286ed604be5"
+      },
+      "fixed_model_sha256": "c71f23c2b9cc0c77411ff26fc9e447539db750596d7557a86bece651cbfde2c4",
+      "statistics": "Mean and sample SD of two run ISRs, each ISR = on-time satisfied / all generated requests * 100.",
+      "preserved": "Other three panels, other algorithms, all other figures and original exploration artifacts.",
+      "limitations": "Development seeds reused; not independent evaluation. Other panels retain existing values.",
+      "new_simulation_runs": 0,
+      "new_training_runs": 0,
+      "verification": "build/validation/grid-isr-adoption-20261203",
+      "artifacts": {
+        "docs/ai/仿真图填充/10_消费者数量_方阵.py": "c9e317caf49732071eb6078defa92dc85b3974604b9affbdf4e5417e62271575",
+        "docs/ai/仿真图填充/10_消费者数量_方阵.png": "5f70f48b824382642437c05ddb8af8b8c41eb53c9e08a9735546d70b1ad279d3",
+        "docs/ai/仿真图填充/10_消费者数量_方阵.svg": "040ee751a0dc831c2e2f8067ba1acce214cd7b1a538b6fa4cf02bfbf6dc3361c",
+        "docs/ai/仿真图填充/10_消费者数量_方阵.pdf": "27b6818cf6c130f0886ebeafbd07fd0b04c9c63cb392f98e05e898bda8612107",
+        "docs/ai/仿真图填充/13_请求速率_方阵.py": "2627caec8d1a44e9d7f19460500cc48a67c1d3a5f5db9c8e897e31f91af7c3b7",
+        "docs/ai/仿真图填充/13_请求速率_方阵.png": "1b4f4b23f6c957103185deb949e38e952dad4787f51e40fe40914e13892d2c26",
+        "docs/ai/仿真图填充/13_请求速率_方阵.svg": "a3924befc30a67254ef34be3e2b3c4b1eaf8864371e8a9efd5546716960caf01",
+        "docs/ai/仿真图填充/13_请求速率_方阵.pdf": "14881191a9634dab450cc58cf0e75f2ead6d16979112f5e5c083f8b7211aa8dc"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "reason": "按用户要求去掉图10/13兴趣满足率子图内局部说明图例，保留原虚线与全部数据。",
+      "figures": [
+        "10_消费者数量_方阵",
+        "13_请求速率_方阵"
+      ],
+      "data_changed": false,
+      "new_simulation_runs": 0,
+      "new_training_runs": 0,
+      "verification": "build/validation/grid-isr-legend-cleanup-20261203",
+      "artifacts": {
+        "docs/ai/仿真图填充/10_消费者数量_方阵.py": "48eac5b0306b216648eae73787266cd733584f22d856e5845d4cd882a0672cb1",
+        "docs/ai/仿真图填充/10_消费者数量_方阵.png": "59acd2d970e0d981fb01c92cb72283d1eb25140e97f7ea63c41d65ffca9dbe61",
+        "docs/ai/仿真图填充/10_消费者数量_方阵.svg": "e393d2954eb7a7e5aea6642fe6873003fcfe366fb0c7f26e79609cf8d38acf74",
+        "docs/ai/仿真图填充/10_消费者数量_方阵.pdf": "0f59e5dadfc0f3d42f448e4a393938bee0bca23dd6db47941ca8e2ef49d74f55",
+        "docs/ai/仿真图填充/13_请求速率_方阵.py": "afd2f56705e0697da165db96b1dfe511f88d04eafeca8606aa98eeaac90e0a74",
+        "docs/ai/仿真图填充/13_请求速率_方阵.png": "8083081bcf03e98b00853359273a65ec64ee84ae172ee449a022d4886b288b43",
+        "docs/ai/仿真图填充/13_请求速率_方阵.svg": "a3fd38f2cbcf463588990d3bb4f54c2bfdca1d06f84560600877a23c2b954e6d",
+        "docs/ai/仿真图填充/13_请求速率_方阵.pdf": "c260b192ba625e6a70fac9044eeab19c0fc1f7a0b43840bd0c94c9263225edfe"
+      }
     }
   ]
 }

@@ -40,7 +40,7 @@
       "spidermap": 112.18293227732576
     }
   },
-  "control_scope": "registration: application-encoded hello Data in [0,20)s; update: delta-only application-encoded hello Data in [20,140)s; other controls: network Face outgoing NDN wire bytes in [20,143.5)s. Three per-run means averaged; 10 vehicles/20ms, historical Spider 13dBm. Excludes LP/MAC.",
+  "control_scope": "registration: application-encoded hello Data in [0,20)s; update: delta-only application-encoded hello Data in [20,140)s; other controls: network Face outgoing NDN wire bytes in [20,143.5)s. Three per-run means averaged; 10 vehicles, historical Spider 13dBm. Excludes LP/MAC.",
   "inference_median_ms": {
     "forward": {
       "circle": 1.398355,

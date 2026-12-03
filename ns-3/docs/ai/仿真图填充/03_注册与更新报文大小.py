@@ -30,7 +30,7 @@ PROVENANCE = {'source_table': 'data/experiments/paper-figures-followup-20261026/
  'source_sha256': '606d96a8cf19b1bf3ae9cc4a41babc2311794646c671f801a8c410b1e5d0ef42',
  'campaign': 'paper-figures-followup-20261026',
  'definition': 'Complete NDN-encoded hello Data before application put; not MAC or successful '
-               'delivery bytes. 20 ms beacons, 10 vehicles. Startup registration [0,20) s; steady '
+               'delivery bytes. 10 vehicles. Startup registration [0,20) s; steady '
                'cache delta [20,140) s. Three per-run mean packet sizes, then equal-run mean and '
                'sample SD.',
  'error_bars': 'One sample standard deviation; complete runs/processes are the repeat unit.'}
@@ -41,7 +41,7 @@ DATA = {'panels': [{'scene': 'all',
              'xlabels': ['Circle', 'Grid', 'Spider'],
              'xlabel': 'Scenario',
              'ylabel': 'Encoded hello Data size (bytes)',
-             'subtitle': 'Registration and cache-update messages (20 ms beacons)',
+             'subtitle': 'Registration and cache-update messages',
              'series': [{'label': 'Registration (startup)',
                          'field': 'registration',
                          'phase': 'startup',
